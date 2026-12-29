@@ -1,4 +1,4 @@
-prix = float(input("prix au compteur"))
+prix = float(input("prix au compteur: "))
 heure = int(input("Heure(0-23): "))
 if prix<0 or heure<0 or heure>23 :
     print("Erreur: donnees invalides")
